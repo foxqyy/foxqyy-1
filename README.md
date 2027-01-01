@@ -1,3 +1,47 @@
-# foxqyy-one
+# 待办清单 · Todo
 
-Initial repository created with WorkBuddy.
+一个零依赖的纯前端待办清单应用，数据保存在浏览器 `localStorage`，打开即可使用。
+
+## 功能
+
+- 添加任务（回车或点「添加」）
+- 勾选完成 / 取消完成
+- 删除单个任务（悬停显示 ×，移动端常显）
+- 双击任务文字进行编辑（回车保存，Esc 取消）
+- 筛选：全部 / 未完成 / 已完成，带数量角标
+- 清除全部已完成任务
+- 顶部统计：总数、已完成、剩余
+- 自动适配浅色 / 深色模式与移动端
+- 多标签页数据同步
+
+## 目录结构
+
+```
+.
+├── index.html    # 页面结构
+├── styles.css    # 样式（含暗色模式、响应式）
+├── app.js        # 全部交互逻辑
+├── .gitignore
+└── README.md
+```
+
+## 运行
+
+直接双击 `index.html` 用浏览器打开即可，无需安装任何依赖。
+
+或者起一个本地静态服务：
+
+```bash
+python3 -m http.server 8000
+# 打开 http://localhost:8000
+```
+
+## 数据存储
+
+任务保存在浏览器 `localStorage` 的 `todo-list.v1` 键中，格式为：
+
+```json
+[{ "id": "…", "text": "写周报", "completed": false, "createdAt": 1760000000000 }]
+```
+
+清除浏览器站点数据会同时清空任务。

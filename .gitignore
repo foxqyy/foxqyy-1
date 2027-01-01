@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.log
+
+# 环境变量与密钥
+.env
+.env.*
+*.pem
+
+# WorkBuddy 本地项目数据
+.workbuddy/
